@@ -1,6 +1,15 @@
+import {useEffect} from "react"
 import {Search, CornerDownRight} from "lucide-react"
+import PostCard from "../components/PostCard"
+
 
 const HomePage = () => {
+
+  useEffect(() => {
+    
+  }, [])
+
+
   return (
     <div className="h-full w-full bg-[#faf9f6] pt-15">
       <div className="h-full max-w-7xl px-8 mx-auto">
@@ -15,6 +24,10 @@ const HomePage = () => {
             </div>
           </div>
         </div>
+
+        <ul className="mt-20 list-none w-full mx-auto">
+          <PostCard/>
+        </ul>
       </div>
     </div>
   )
