@@ -1,13 +1,9 @@
 import {useEffect} from "react"
 import {Search, CornerDownRight} from "lucide-react"
 import PostCard from "../components/PostCard"
-
+import postService from "../services/postService"
 
 const HomePage = () => {
-
-  useEffect(() => {
-    
-  }, [])
 
 
   return (
